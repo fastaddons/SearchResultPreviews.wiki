@@ -1,7 +1,7 @@
 # Welcome to the `Search Result Previews` wiki!
 
 ## Opera setup
-If you are using Opera browser, the extension won't work without enabling access to search page in the Opera settings first!
+If you are using ⭕ Opera browser, the extension won't work without enabling access to search page in the Opera settings first!
 
 1. open Opera extensions page - through the menu, or by pressing `Ctrl + Shift + E` or by visiting:  
 
